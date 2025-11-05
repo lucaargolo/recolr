@@ -51,6 +51,9 @@ h3 {
 }
 
 .button {
+    display: flex;
+    gap: 5px;
+    width: calc(100% - 20px - 4px - 10px);
     background-color: var(--color-canvas);
     padding: 10px;
     border: 2px solid var(--color-accent);
@@ -112,6 +115,31 @@ h3 {
     padding: 10px;
     border-radius: 10px;
 }
+
+
+.popup {
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #00000090;
+}
+
+.selector {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-fg);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
 
 .display {
     display: flex;
