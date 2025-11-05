@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Recolr</title>
+        <link rel="stylesheet" href="./style.css">
+        <script src="./libs/culori.umd.js"></script>
+        <script src="./src/colors.js"></script>
+    </head>
+    <body>
+        <h1>Recolr</h1>
+        <div class="screen">
+            <div class="default">
+                <div class="input">
+                    <div class="display">
+                        <h3>Input Reference</h3>
+                        <div class="image_input">
+                            <canvas id="input_reference"></canvas>
+                        </div>
+                        <div class="palette">
+                            <canvas id="input_reference_palette"></canvas>
+                        </div>
+                    </div>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="currentColor">
+                        <path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/>
+                    </svg>
+                    <div class="display">
+                        <h3>Input Image</h3>
+                        <div class="image_input">
+                            <canvas id="input"></canvas>
+                        </div>
+                        <div class="palette">
+                            <canvas id="input_palette"></canvas>
+                        </div>
+                    </div>
+                </div>
+                <div class="output">
+                    <div class="display">
+                        <h3>Output Reference</h3>
+                        <div class="image_input">
+                            <canvas id="output_reference"></canvas>
+                        </div>
+                        <div class="palette">
+                            <canvas id="output_reference_palette"></canvas>
+                        </div>
+                    </div>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="currentColor">
+                        <path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/>
+                    </svg>
+                    <div class="display">
+                        <h3>Output Image</h3>
+                        <div class="image_output">
+                            <canvas id="output"></canvas>
+                        </div>
+                        <div class="palette">
+                            <canvas id="output_palette"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="settings" id="settings">
+                <h3>Settings</h3>
+            </div>
+        </div>
+    </body>
+    <script src="./src/settings.js"></script>
+    <script src="./index.js"></script>
+</html>
